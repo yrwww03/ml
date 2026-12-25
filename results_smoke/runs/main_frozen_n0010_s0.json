@@ -1,0 +1,168 @@
+{
+ "config": {
+  "stage": "main",
+  "strategy": "frozen",
+  "n_per_class": 10,
+  "lr": 0.1,
+  "seed": 0,
+  "steps": 50,
+  "eval_every": 25,
+  "batch_size": 64,
+  "image_size": 224,
+  "weight_decay": 0.0001,
+  "amp": true
+ },
+ "val_acc": 0.825,
+ "train_seconds": 0.9033654844388366,
+ "diverged": false,
+ "trainable_parameters": 5130,
+ "history": [
+  {
+   "step": 25,
+   "train_loss": 0.5204986190795898,
+   "val_acc": 0.824
+  },
+  {
+   "step": 50,
+   "train_loss": 0.007263962626457215,
+   "val_acc": 0.825
+  }
+ ],
+ "torch_version": "2.6.0+cu124",
+ "device": "NVIDIA GeForce RTX 4090",
+ "classes": [
+  "AnnualCrop",
+  "Forest",
+  "HerbaceousVegetation",
+  "Highway",
+  "Industrial",
+  "Pasture",
+  "PermanentCrop",
+  "Residential",
+  "River",
+  "SeaLake"
+ ],
+ "confusion": [
+  [
+   426,
+   4,
+   3,
+   8,
+   4,
+   17,
+   26,
+   0,
+   12,
+   0
+  ],
+  [
+   1,
+   490,
+   3,
+   0,
+   0,
+   2,
+   0,
+   0,
+   0,
+   4
+  ],
+  [
+   1,
+   58,
+   391,
+   4,
+   0,
+   2,
+   2,
+   37,
+   2,
+   3
+  ],
+  [
+   28,
+   4,
+   5,
+   356,
+   24,
+   9,
+   19,
+   11,
+   44,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   5,
+   472,
+   0,
+   0,
+   21,
+   2,
+   0
+  ],
+  [
+   7,
+   44,
+   11,
+   20,
+   0,
+   408,
+   4,
+   2,
+   4,
+   0
+  ],
+  [
+   9,
+   0,
+   23,
+   24,
+   16,
+   5,
+   349,
+   71,
+   3,
+   0
+  ],
+  [
+   1,
+   1,
+   0,
+   3,
+   23,
+   0,
+   1,
+   469,
+   2,
+   0
+  ],
+  [
+   20,
+   13,
+   2,
+   91,
+   18,
+   28,
+   4,
+   6,
+   318,
+   0
+  ],
+  [
+   2,
+   21,
+   1,
+   0,
+   1,
+   6,
+   0,
+   0,
+   63,
+   406
+  ]
+ ],
+ "test_acc": 0.817
+}

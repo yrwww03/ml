@@ -1,0 +1,33 @@
+{
+ "config": {
+  "stage": "tune",
+  "strategy": "frozen",
+  "n_per_class": 50,
+  "lr": 0.1,
+  "seed": 100,
+  "steps": 50,
+  "eval_every": 25,
+  "batch_size": 64,
+  "image_size": 224,
+  "weight_decay": 0.0001,
+  "amp": true
+ },
+ "val_acc": 0.892,
+ "train_seconds": 0.9053268451243639,
+ "diverged": false,
+ "trainable_parameters": 5130,
+ "history": [
+  {
+   "step": 25,
+   "train_loss": 0.7261034393310547,
+   "val_acc": 0.867
+  },
+  {
+   "step": 50,
+   "train_loss": 0.19644384384155272,
+   "val_acc": 0.892
+  }
+ ],
+ "torch_version": "2.6.0+cu124",
+ "device": "NVIDIA GeForce RTX 4090"
+}

@@ -1,0 +1,9 @@
+strategy,n_per_class,seed,lr,test_acc,val_acc,train_seconds,diverged
+finetune,10,0,0.01,0.8286,0.839,2.0,False
+finetune,50,0,0.01,0.9168,0.927,2.0,False
+frozen,10,0,0.1,0.817,0.825,0.9,False
+frozen,50,0,0.1,0.8794,0.902,0.9,False
+last1,50,0,0.01,0.9156,0.924,1.1,False
+last2,50,0,0.01,0.9284,0.925,1.3,False
+scratch,10,0,0.01,0.5776,0.628,2.0,False
+scratch,50,0,0.01,0.567,0.595,2.0,False
