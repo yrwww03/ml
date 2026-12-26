@@ -1,0 +1,123 @@
+{
+ "config": {
+  "stage": "tune",
+  "strategy": "frozen",
+  "n_per_class": 1000,
+  "lr": 1.0,
+  "seed": 100,
+  "steps": 3000,
+  "eval_every": 150,
+  "batch_size": 64,
+  "image_size": 224,
+  "weight_decay": 0.0001,
+  "amp": true
+ },
+ "val_acc": 0.954,
+ "train_seconds": 67.75694486685097,
+ "diverged": false,
+ "trainable_parameters": 5130,
+ "history": [
+  {
+   "step": 150,
+   "train_loss": 2.0811442057291667,
+   "val_acc": 0.829
+  },
+  {
+   "step": 300,
+   "train_loss": 4.345726725260417,
+   "val_acc": 0.871
+  },
+  {
+   "step": 450,
+   "train_loss": 3.917781982421875,
+   "val_acc": 0.889
+  },
+  {
+   "step": 600,
+   "train_loss": 3.9103877766927084,
+   "val_acc": 0.907
+  },
+  {
+   "step": 750,
+   "train_loss": 2.870383707682292,
+   "val_acc": 0.915
+  },
+  {
+   "step": 900,
+   "train_loss": 2.3149072265625,
+   "val_acc": 0.878
+  },
+  {
+   "step": 1050,
+   "train_loss": 2.507554117838542,
+   "val_acc": 0.927
+  },
+  {
+   "step": 1200,
+   "train_loss": 2.051707967122396,
+   "val_acc": 0.892
+  },
+  {
+   "step": 1350,
+   "train_loss": 1.9932094319661458,
+   "val_acc": 0.931
+  },
+  {
+   "step": 1500,
+   "train_loss": 1.6906482950846353,
+   "val_acc": 0.931
+  },
+  {
+   "step": 1650,
+   "train_loss": 1.2943234252929687,
+   "val_acc": 0.912
+  },
+  {
+   "step": 1800,
+   "train_loss": 0.9363390096028645,
+   "val_acc": 0.942
+  },
+  {
+   "step": 1950,
+   "train_loss": 0.7934036763509115,
+   "val_acc": 0.948
+  },
+  {
+   "step": 2100,
+   "train_loss": 0.8761482747395833,
+   "val_acc": 0.937
+  },
+  {
+   "step": 2250,
+   "train_loss": 0.5587939453125,
+   "val_acc": 0.932
+  },
+  {
+   "step": 2400,
+   "train_loss": 0.4196479034423828,
+   "val_acc": 0.951
+  },
+  {
+   "step": 2550,
+   "train_loss": 0.3896100362141927,
+   "val_acc": 0.956
+  },
+  {
+   "step": 2700,
+   "train_loss": 0.3668561808268229,
+   "val_acc": 0.952
+  },
+  {
+   "step": 2850,
+   "train_loss": 0.32177327473958334,
+   "val_acc": 0.953
+  },
+  {
+   "step": 3000,
+   "train_loss": 0.27805440266927084,
+   "val_acc": 0.954
+  }
+ ],
+ "torch_version": "2.6.0+cu124",
+ "device": "NVIDIA GeForce RTX 4090"
+}

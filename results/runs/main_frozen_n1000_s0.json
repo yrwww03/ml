@@ -1,0 +1,258 @@
+{
+ "config": {
+  "stage": "main",
+  "strategy": "frozen",
+  "n_per_class": 1000,
+  "lr": 0.1,
+  "seed": 0,
+  "steps": 3000,
+  "eval_every": 150,
+  "batch_size": 64,
+  "image_size": 224,
+  "weight_decay": 0.0001,
+  "amp": true
+ },
+ "val_acc": 0.96,
+ "train_seconds": 99.04181700479239,
+ "diverged": false,
+ "trainable_parameters": 5130,
+ "history": [
+  {
+   "step": 150,
+   "train_loss": 0.5995846048990885,
+   "val_acc": 0.863
+  },
+  {
+   "step": 300,
+   "train_loss": 0.4324295552571615,
+   "val_acc": 0.91
+  },
+  {
+   "step": 450,
+   "train_loss": 0.3122877248128255,
+   "val_acc": 0.922
+  },
+  {
+   "step": 600,
+   "train_loss": 0.2600774383544922,
+   "val_acc": 0.942
+  },
+  {
+   "step": 750,
+   "train_loss": 0.27031336466471356,
+   "val_acc": 0.936
+  },
+  {
+   "step": 900,
+   "train_loss": 0.20568476359049478,
+   "val_acc": 0.939
+  },
+  {
+   "step": 1050,
+   "train_loss": 0.21322274525960286,
+   "val_acc": 0.936
+  },
+  {
+   "step": 1200,
+   "train_loss": 0.20728805541992187,
+   "val_acc": 0.93
+  },
+  {
+   "step": 1350,
+   "train_loss": 0.18274684906005859,
+   "val_acc": 0.945
+  },
+  {
+   "step": 1500,
+   "train_loss": 0.15321269989013672,
+   "val_acc": 0.943
+  },
+  {
+   "step": 1650,
+   "train_loss": 0.1464898681640625,
+   "val_acc": 0.954
+  },
+  {
+   "step": 1800,
+   "train_loss": 0.13441822052001953,
+   "val_acc": 0.958
+  },
+  {
+   "step": 1950,
+   "train_loss": 0.14394615173339845,
+   "val_acc": 0.96
+  },
+  {
+   "step": 2100,
+   "train_loss": 0.12045239766438802,
+   "val_acc": 0.957
+  },
+  {
+   "step": 2250,
+   "train_loss": 0.1054556401570638,
+   "val_acc": 0.956
+  },
+  {
+   "step": 2400,
+   "train_loss": 0.09728246688842773,
+   "val_acc": 0.957
+  },
+  {
+   "step": 2550,
+   "train_loss": 0.10488398234049479,
+   "val_acc": 0.955
+  },
+  {
+   "step": 2700,
+   "train_loss": 0.09360771814982097,
+   "val_acc": 0.96
+  },
+  {
+   "step": 2850,
+   "train_loss": 0.09607599258422851,
+   "val_acc": 0.959
+  },
+  {
+   "step": 3000,
+   "train_loss": 0.09757439931233725,
+   "val_acc": 0.96
+  }
+ ],
+ "torch_version": "2.6.0+cu124",
+ "device": "NVIDIA GeForce RTX 4090",
+ "classes": [
+  "AnnualCrop",
+  "Forest",
+  "HerbaceousVegetation",
+  "Highway",
+  "Industrial",
+  "Pasture",
+  "PermanentCrop",
+  "Residential",
+  "River",
+  "SeaLake"
+ ],
+ "confusion": [
+  [
+   457,
+   0,
+   2,
+   7,
+   0,
+   7,
+   13,
+   1,
+   10,
+   3
+  ],
+  [
+   0,
+   484,
+   5,
+   0,
+   0,
+   6,
+   0,
+   0,
+   0,
+   5
+  ],
+  [
+   0,
+   5,
+   461,
+   3,
+   0,
+   8,
+   14,
+   1,
+   6,
+   2
+  ],
+  [
+   5,
+   0,
+   2,
+   459,
+   7,
+   1,
+   2,
+   2,
+   22,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   8,
+   480,
+   0,
+   1,
+   9,
+   2,
+   0
+  ],
+  [
+   1,
+   4,
+   5,
+   3,
+   0,
+   478,
+   3,
+   0,
+   6,
+   0
+  ],
+  [
+   9,
+   0,
+   22,
+   5,
+   5,
+   3,
+   453,
+   2,
+   1,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   3,
+   4,
+   0,
+   1,
+   490,
+   2,
+   0
+  ],
+  [
+   2,
+   1,
+   0,
+   21,
+   1,
+   7,
+   1,
+   0,
+   465,
+   2
+  ],
+  [
+   0,
+   3,
+   0,
+   0,
+   0,
+   2,
+   0,
+   0,
+   7,
+   488
+  ]
+ ],
+ "test_acc": 0.943
+}
